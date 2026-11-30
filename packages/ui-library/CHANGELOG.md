@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.40.1](https://github.com/ab-ui-tools/ab-ui-tools/compare/@ab.uitools/ui-library@1.40.0...@ab.uitools/ui-library@1.40.1) (2026-11-30)
+
+### Bug Fixes
+
+- react calendar active start date issue ([b336adb](https://github.com/ab-ui-tools/ab-ui-tools/commit/b336adb9b6625b17316b52104aa7d321650e98a2))
+
 # [1.40.0](https://github.com/ab-ui-tools/ab-ui-tools/compare/@ab.uitools/ui-library@1.39.3...@ab.uitools/ui-library@1.40.0) (2026-11-30)
 
 ### Features
