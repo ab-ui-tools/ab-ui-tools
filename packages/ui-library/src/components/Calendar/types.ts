@@ -65,6 +65,7 @@ export interface IDesktopViewProp extends CalendarProps {
   draftValue?: TValuePiece;
   handleDayClick: (date: Date) => void;
   getTileClassName: (date: Date) => string | null;
+  startDate?: Date;
 }
 
 export type TSingleDateFastActions = {

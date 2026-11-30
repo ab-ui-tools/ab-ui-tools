@@ -42,6 +42,7 @@ export const CalendarPopup = ({
   dateFormat = 'dd/MM/yyyy',
   defaultValue,
   closeCalendarPopup,
+  activeStartDate,
   locale = 'en',
   maxDate,
   minDate,
@@ -386,6 +387,7 @@ export const CalendarPopup = ({
               maxYear={maxYear}
               draftRange={draftRange}
               draftValue={draftValue}
+              startDate={activeStartDate}
               canRangeSelect={canRangeSelect}
               handleDayClick={handleChange}
               getTileClassName={getTileClassName}
