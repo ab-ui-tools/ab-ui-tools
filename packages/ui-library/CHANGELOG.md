@@ -3,6 +3,13 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [1.40.0](https://github.com/ab-ui-tools/ab-ui-tools/compare/@ab.uitools/ui-library@1.39.3...@ab.uitools/ui-library@1.40.0) (2026-11-30)
+
+### Features
+
+- new input fields components ([3513199](https://github.com/ab-ui-tools/ab-ui-tools/commit/3513199f9cb6e5a0cae8bfb26c7536859c5b02b6))
+- new input fields components ([cbc4ae5](https://github.com/ab-ui-tools/ab-ui-tools/commit/cbc4ae59a7c14fd4befba0a2216fd4f4d283a7cb))
+
 ## [1.39.3](https://github.com/ab-ui-tools/ab-ui-tools/compare/@ab.uitools/ui-library@1.39.2...@ab.uitools/ui-library@1.39.3) (2026-11-24)
 
 ### Bug Fixes

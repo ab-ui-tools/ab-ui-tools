@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [1.15.0](https://github.com/ab-devtools/uilibrary/compare/@ab.uitools/storybook@1.14.13...@ab.uitools/storybook@1.15.0) (2026-11-30)
+
+### Features
+
+- new input fields components ([cbc4ae5](https://github.com/ab-devtools/uilibrary/commit/cbc4ae59a7c14fd4befba0a2216fd4f4d283a7cb))
+
 ## [1.14.13](https://github.com/ab-devtools/uilibrary/compare/@ab.uitools/storybook@1.14.12...@ab.uitools/storybook@1.14.13) (2026-11-24)
 
 ### Bug Fixes
