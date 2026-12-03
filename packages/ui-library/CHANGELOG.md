@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.40.2](https://github.com/ab-ui-tools/ab-ui-tools/compare/@ab.uitools/ui-library@1.40.1...@ab.uitools/ui-library@1.40.2) (2026-12-01)
+
+### Bug Fixes
+
+- action column ui issue in safary ([b9cb13a](https://github.com/ab-ui-tools/ab-ui-tools/commit/b9cb13a5d31e69b68a6c15e0ab320436e20bc684))
+
 ## [1.40.1](https://github.com/ab-ui-tools/ab-ui-tools/compare/@ab.uitools/ui-library@1.40.0...@ab.uitools/ui-library@1.40.1) (2026-11-30)
 
 ### Bug Fixes
