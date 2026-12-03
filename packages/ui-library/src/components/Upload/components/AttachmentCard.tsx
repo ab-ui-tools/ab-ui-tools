@@ -14,8 +14,10 @@ import IconDismissCircle from '../../SVGIcons/IconDismissCircle';
 import IconDismiss from '../../SVGIcons/IconDismiss';
 import IconDelete from '../../SVGIcons/IconDelete';
 import IconCheckmarkCircle from '../../SVGIcons/IconCheckmarkCircle';
-import IconArrowSync from '../../SVGIcons/IconArrowSync';
 import IconArrowDownload from '../../SVGIcons/IconArrowDownload';
+import IconArrowClockwise from '../../SVGIcons/IconArrowClockwise';
+import { Progress } from '../../Progress';
+import { Image } from '../../Image';
 import { ButtonIcon } from '../../ButtonIcon';
 
 const clampProgress = (value: number): number => Math.max(0, Math.min(100, Math.round(value)));
@@ -40,7 +42,6 @@ export const AttachmentCard = (props: TAttachmentCardProps): ReactElement => {
 
   const { name, size, progress, status, errorMessage } = file;
   const config = getFileTypeConfig(name);
-  const IconComponent = config.Icon;
 
   const hasProgress = typeof progress === 'number' && progress >= 0 && progress < 100;
   const isUploading = status === UploadFileStatus.uploading || (hasProgress && status !== UploadFileStatus.error);
@@ -84,7 +85,6 @@ export const AttachmentCard = (props: TAttachmentCardProps): ReactElement => {
   return (
     <div
       className={classnames('attachment-card', {
-        'attachment-card--full-width': fullWidth,
         'attachment-card--disabled': disabled,
         'attachment-card--error': isError,
         'attachment-card--uploading': isUploading,
@@ -92,38 +92,28 @@ export const AttachmentCard = (props: TAttachmentCardProps): ReactElement => {
       })}
       onClick={handleClick}
     >
-      <div className={`attachment-card__icon attachment-card__icon--${config.color}`}>
-        <IconComponent size="small" type="inverse" />
-      </div>
+      <Image imagePath={config.src} className={'attachment-card__icon'} />
 
       <div className="attachment-card__info">
-        <Text size="small" weight="semibold" className="attachment-card__name" title={name}>
+        <Text weight="semibold" className="attachment-card__name" title={name}>
           {name}
         </Text>
 
         <div className="attachment-card__meta">
           {typeof size === 'number' && size > 0 ? (
-            <Text size="xsmall" type="tertiary" className="attachment-card__size">
+            <Text type="tertiary" className="attachment-card__meta__text attachment-card__file-size">
               {formatFileSize(size)}
             </Text>
           ) : null}
 
           {isUploading ? (
-            <span
-              className="attachment-card__progress"
-              role="progressbar"
-              aria-valuenow={progressValue}
-              aria-valuemin={0}
-              aria-valuemax={100}
-            >
-              <span className="attachment-card__progress-fill" style={{ width: `${progressValue}%` }} />
-            </span>
+            <Progress type={'linear'} percent={progressValue} className={'attachment-card__progress'} noText={true} />
           ) : null}
 
           {isError ? (
             <span className="attachment-card__status">
               <IconDismissCircle size="xsmall" type="danger-light" />
-              <Text size="xsmall" type="danger-light">
+              <Text type="danger-light" className={'attachment-card__meta__text'}>
                 {errorMessage || uploadFailedLabel}
               </Text>
             </span>
@@ -132,7 +122,7 @@ export const AttachmentCard = (props: TAttachmentCardProps): ReactElement => {
           {!isError && !isUploading && downloaded ? (
             <span className="attachment-card__status">
               <IconCheckmarkCircle size="xsmall" type="brand-light" />
-              <Text size="xsmall" type="brand-light">
+              <Text type="brand-light" className={'attachment-card__meta__text'}>
                 {downloadedLabel}
               </Text>
             </span>
@@ -143,45 +133,32 @@ export const AttachmentCard = (props: TAttachmentCardProps): ReactElement => {
       <div className="attachment-card__actions">
         {isUploading ? (
           canRemove ? (
-            <ButtonIcon
-              size="medium"
-              aria-label={removeAriaLabel}
-              iconProps={{ Component: IconDismiss, type: 'tertiary' }}
-              onClick={handleRemove}
-            />
+            <ButtonIcon aria-label={removeAriaLabel} iconProps={{ Component: IconDismiss }} onClick={handleRemove} />
           ) : (
             <ButtonIcon
-              size="medium"
               aria-label={uploadingAriaLabel}
               className="attachment-card__spinner"
-              iconProps={{ Component: IconSpinner, type: 'tertiary' }}
+              iconProps={{ Component: IconSpinner }}
             />
           )
         ) : (
           <>
             {canRetry ? (
               <ButtonIcon
-                size="medium"
                 aria-label={retryAriaLabel}
-                iconProps={{ Component: IconArrowSync, type: 'tertiary' }}
+                iconProps={{ Component: IconArrowClockwise }}
                 onClick={handleRetry}
               />
             ) : null}
             {canDownload ? (
               <ButtonIcon
-                size="medium"
                 aria-label={downloadAriaLabel}
-                iconProps={{ Component: IconArrowDownload, type: 'tertiary' }}
+                iconProps={{ Component: IconArrowDownload }}
                 onClick={handleDownload}
               />
             ) : null}
             {canRemove ? (
-              <ButtonIcon
-                size="medium"
-                aria-label={removeAriaLabel}
-                iconProps={{ Component: IconDelete, type: 'tertiary' }}
-                onClick={handleRemove}
-              />
+              <ButtonIcon aria-label={removeAriaLabel} iconProps={{ Component: IconDelete }} onClick={handleRemove} />
             ) : null}
           </>
         )}
