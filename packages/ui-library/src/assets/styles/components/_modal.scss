@@ -157,6 +157,17 @@
     }
   }
 
+  &--full {
+    padding: 0;
+
+    #{$this}__container {
+      max-height: unset !important;
+      max-width: unset !important;
+      height: 100%;
+      border-radius: 0;
+    }
+  }
+
   &:not(&#{$this}--confirmation) {
     @include mixin.screen('phablet', max) {
       --ds-modal-overlay-padding: var(--ds-space-40) 0 0;
@@ -176,7 +187,8 @@
     }
 
     #{$this}__content {
-      overflow-y: scroll;
+      flex: 1;
+      min-height: 0;
       margin-right: var(--ds-space-10);
     }
 
