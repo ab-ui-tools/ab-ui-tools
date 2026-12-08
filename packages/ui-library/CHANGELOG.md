@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.40.3](https://github.com/ab-ui-tools/ab-ui-tools/compare/@ab.uitools/ui-library@1.40.2...@ab.uitools/ui-library@1.40.3) (2026-12-08)
+
+### Bug Fixes
+
+- remove additional background from items in mobile ([7aacb14](https://github.com/ab-ui-tools/ab-ui-tools/commit/7aacb144ca77b6fde9517ea725b50ecb1a873701))
+
 ## [1.40.2](https://github.com/ab-ui-tools/ab-ui-tools/compare/@ab.uitools/ui-library@1.40.1...@ab.uitools/ui-library@1.40.2) (2026-12-01)
 
 ### Bug Fixes
