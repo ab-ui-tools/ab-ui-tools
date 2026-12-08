@@ -187,6 +187,7 @@
     }
 
     #{$this}__content {
+      overflow-y: scroll;
       flex: 1;
       min-height: 0;
       margin-right: var(--ds-space-10);
