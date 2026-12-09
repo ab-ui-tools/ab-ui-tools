@@ -1,5 +1,5 @@
 export const DEFAULT_ALLOWED_TYPES =
-  'application/pdf, .png, .jpg, .jpeg, image/jpeg, image/png, image/jpg, text/plain, image/*, .pdf, .doc, .docx, application/vnd';
+  'application/pdf, .png, .jpg, .jpeg, image/jpeg, image/png, image/jpg, text/plain, image/*, .pdf, .doc, .docx, .xls, .xlsx, .xlsm, application/vnd';
 
 export const DEFAULT_MAX_FILE_SIZE = 25 * 1024 * 1024;
 

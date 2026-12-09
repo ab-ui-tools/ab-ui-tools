@@ -33,7 +33,6 @@ export const AttachmentCard = (props: TAttachmentCardProps): ReactElement => {
     removeAriaLabel = 'Հեռացնել',
     downloadAriaLabel = 'Ներբեռնել',
     uploadingAriaLabel = 'Ներբեռնվում է',
-    fullWidth,
     onRemove,
     onDownload,
     onRetry,
