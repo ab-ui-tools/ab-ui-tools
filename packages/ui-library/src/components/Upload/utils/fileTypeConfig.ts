@@ -1,33 +1,38 @@
 import type { TFileTypeConfig } from '../types';
 
-const FILE_ICONS_BASE = `../../../assets/images/files`;
+import xlsIcon from '../../../assets/images/files/xls.svg';
+import pdfIcon from '../../../assets/images/files/pdf.svg';
+import imgIcon from '../../../assets/images/files/img.svg';
+import docIcon from '../../../assets/images/files/doc.svg';
+import defaultIcon from '../../../assets/images/files/default.svg';
 
 const EXTENSION_MAP: Record<string, TFileTypeConfig> = {
-  pdf: { src: `${FILE_ICONS_BASE}/pdf.svg`, label: 'PDF' },
-  doc: { src: `${FILE_ICONS_BASE}/doc.svg`, label: 'DOC' },
-  docx: { src: `${FILE_ICONS_BASE}/doc.svg`, label: 'DOCX' },
-  xls: { src: `${FILE_ICONS_BASE}/xls.svg`, label: 'XLS' },
-  xlsx: { src: `${FILE_ICONS_BASE}/xls.svg`, label: 'XLSX' },
-  csv: { src: `${FILE_ICONS_BASE}/default.svg`, label: 'CSV' },
-  ppt: { src: `${FILE_ICONS_BASE}/default.svg`, label: 'PPT' },
-  pptx: { src: `${FILE_ICONS_BASE}/default.svg`, label: 'PPTX' },
-  txt: { src: `${FILE_ICONS_BASE}/default.svg`, label: 'TXT' },
-  png: { src: `${FILE_ICONS_BASE}/img.svg`, label: 'PNG' },
-  jpg: { src: `${FILE_ICONS_BASE}/img.svg`, label: 'JPG' },
-  jpeg: { src: `${FILE_ICONS_BASE}/img.svg`, label: 'JPEG' },
-  gif: { src: `${FILE_ICONS_BASE}/img.svg`, label: 'GIF' },
-  webp: { src: `${FILE_ICONS_BASE}/img.svg`, label: 'WEBP' },
-  svg: { src: `${FILE_ICONS_BASE}/img.svg`, label: 'SVG' },
-  heic: { src: `${FILE_ICONS_BASE}/img.svg`, label: 'HEIC' },
-  mp4: { src: `${FILE_ICONS_BASE}/default.svg`, label: 'MP4' },
-  mov: { src: `${FILE_ICONS_BASE}/default.svg`, label: 'MOV' },
-  avi: { src: `${FILE_ICONS_BASE}/default.svg`, label: 'AVI' },
-  mkv: { src: `${FILE_ICONS_BASE}/default.svg`, label: 'MKV' },
+  pdf: { src: pdfIcon, label: 'PDF' },
+  doc: { src: docIcon, label: 'DOC' },
+  docx: { src: docIcon, label: 'DOCX' },
+  xls: { src: xlsIcon, label: 'XLS' },
+  xlsx: { src: xlsIcon, label: 'XLSX' },
+  xlsm: { src: xlsIcon, label: 'XLSM' },
+  csv: { src: defaultIcon, label: 'CSV' },
+  ppt: { src: defaultIcon, label: 'PPT' },
+  pptx: { src: defaultIcon, label: 'PPTX' },
+  txt: { src: defaultIcon, label: 'TXT' },
+  png: { src: imgIcon, label: 'PNG' },
+  jpg: { src: imgIcon, label: 'JPG' },
+  jpeg: { src: imgIcon, label: 'JPEG' },
+  gif: { src: imgIcon, label: 'GIF' },
+  webp: { src: imgIcon, label: 'WEBP' },
+  svg: { src: imgIcon, label: 'SVG' },
+  heic: { src: imgIcon, label: 'HEIC' },
+  mp4: { src: defaultIcon, label: 'MP4' },
+  mov: { src: defaultIcon, label: 'MOV' },
+  avi: { src: defaultIcon, label: 'AVI' },
+  mkv: { src: defaultIcon, label: 'MKV' },
 };
 
 const DEFAULT_CONFIG: TFileTypeConfig = {
   label: 'FILE',
-  src: `${FILE_ICONS_BASE}/default.svg`,
+  src: defaultIcon,
 };
 
 export const getFileExtension = (name: string): string => {
