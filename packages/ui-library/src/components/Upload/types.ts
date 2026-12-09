@@ -1,5 +1,6 @@
 import type { JSX, ReactNode } from 'react';
 
+import type { TSVGIconType } from '../SVGIcons/types';
 import type { IFormCompProps, TSVGIconComponent } from '../../types/globalTypes';
 
 export enum UploadErrorType {
@@ -89,6 +90,10 @@ export interface TAttachmentCardProps {
   onDownload?: (file: TUploadFile) => void;
   onRetry?: (file: TUploadFile) => void;
   onClick?: (file: TUploadFile) => void;
+  iconProps?: {
+    Component: TSVGIconComponent;
+    type?: TSVGIconType;
+  };
 }
 
 export interface TScrollableCarouselProps {

@@ -4,7 +4,7 @@ import React, { useCallback } from 'react';
 import classnames from 'classnames';
 
 import type { TAttachmentCardProps } from '../types';
-import type { TClickEventType } from '../../../types/globalTypes';
+import type { TClickEventType, TSVGIconComponent } from '../../../types/globalTypes';
 
 import { getFileTypeConfig, formatFileSize } from '../utils';
 import { UploadFileStatus } from '../types';
@@ -31,6 +31,7 @@ export const AttachmentCard = (props: TAttachmentCardProps): ReactElement => {
     removeAriaLabel = 'Հեռացնել',
     downloadAriaLabel = 'Ներբեռնել',
     uploadingAriaLabel = 'Ներբեռնվում է',
+    iconProps,
     fullWidth,
     onRemove,
     onDownload,
@@ -40,7 +41,7 @@ export const AttachmentCard = (props: TAttachmentCardProps): ReactElement => {
 
   const { name, size, progress, status, errorMessage } = file;
   const config = getFileTypeConfig(name);
-  const IconComponent = config.Icon;
+  const IconComponent = iconProps?.Component || config.Icon;
 
   const hasProgress = typeof progress === 'number' && progress >= 0 && progress < 100;
   const isUploading = status === UploadFileStatus.uploading || (hasProgress && status !== UploadFileStatus.error);
@@ -93,7 +94,7 @@ export const AttachmentCard = (props: TAttachmentCardProps): ReactElement => {
       onClick={handleClick}
     >
       <div className={`attachment-card__icon attachment-card__icon--${config.color}`}>
-        <IconComponent size="small" type="inverse" />
+        <IconComponent size="small" type={iconProps?.type || 'inverse'} />
       </div>
 
       <div className="attachment-card__info">
