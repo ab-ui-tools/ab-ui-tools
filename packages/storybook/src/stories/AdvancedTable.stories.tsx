@@ -326,6 +326,12 @@ const meta = {
       control: 'boolean',
       description: 'Enable row-level collapsible functionality',
     },
+    getRowUrl: {
+      control: 'boolean',
+      mapping: { true: ({ id }: { id: string }) => `#/users/${id}`, false: undefined },
+      description:
+        'Makes each row a link to the returned URL, so it can be opened in a new tab (right-click, Ctrl/Cmd + click, middle click). A plain click still calls onRowClick.',
+    },
   },
 } as const;
 
