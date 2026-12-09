@@ -36,7 +36,7 @@
 
   &:not(#{$this}--positioned) {
     width: fit-content;
-    height: 100vh;
+    height: 100dvh;
 
     #{$this}__container {
       height: 100%;
@@ -56,11 +56,10 @@
       border: var(--ds-side-sheet-border);
 
       @include mixin.screen('phablet', max) {
-        right: initial !important;
-        bottom: 0;
-        border-bottom-left-radius: 0;
-        border-bottom-right-radius: 0;
+        border-radius: 0;
+        border-width: 0;
         box-shadow: none;
+        height: 100%;
       }
 
       @include mixin.screen('phablet', min) {
@@ -98,12 +97,6 @@
     width: 100%;
     position: relative;
     background-color: var(--ds-side-sheet-bg);
-
-    @include mixin.screen('phablet', max) {
-      max-height: 100%;
-      max-width: unset !important;
-      animation: show 0.4s ease-in;
-    }
 
     &--small {
       max-width: var(--ds-side-sheet-width-sm);
@@ -154,6 +147,7 @@
 
   &__content {
     flex: 1;
+    min-height: 0;
     padding: var(--ds-side-sheet-content-padding);
   }
 
