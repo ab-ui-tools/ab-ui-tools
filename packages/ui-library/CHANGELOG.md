@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.41.3](https://github.com/ab-ui-tools/ab-ui-tools/compare/@ab.uitools/ui-library@1.41.2...@ab.uitools/ui-library@1.41.3) (2026-12-09)
+
+### Bug Fixes
+
+- fix for side sheet component mobile view ([9d59981](https://github.com/ab-ui-tools/ab-ui-tools/commit/9d599819b147b2d2311a07411897125a1eee0b84))
+
 ## [1.41.2](https://github.com/ab-ui-tools/ab-ui-tools/compare/@ab.uitools/ui-library@1.41.1...@ab.uitools/ui-library@1.41.2) (2026-12-09)
 
 ### Bug Fixes
