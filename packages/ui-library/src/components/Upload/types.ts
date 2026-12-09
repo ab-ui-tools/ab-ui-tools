@@ -100,7 +100,6 @@ export interface TScrollableCarouselProps {
 }
 
 export interface TFileTypeConfig {
-  Icon: TSVGIconComponent;
-  color: 'brand' | 'danger' | 'warning' | 'success' | 'info' | 'discovery' | 'grey';
+  src: string;
   label: string;
 }

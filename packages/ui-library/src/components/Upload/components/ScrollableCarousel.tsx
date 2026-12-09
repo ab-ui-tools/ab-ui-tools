@@ -30,26 +30,26 @@ export const ScrollableCarousel = ({
 
   return (
     <div className={classnames('upload-carousel', className)}>
-      <div ref={trackRef} className="upload-carousel__track" onScroll={recompute}>
+      <div ref={trackRef} className="upload-carousel__track scrollbar scrollbar--horizontal" onScroll={recompute}>
         {children}
       </div>
 
       {canScrollLeft ? (
         <ButtonIcon
-          size="medium"
+          size={'large'}
           aria-label={prevAriaLabel}
           className="upload-carousel__arrow upload-carousel__arrow--prev"
-          iconProps={{ Component: IconArrowLeft, type: 'primary' }}
+          iconProps={{ Component: IconArrowLeft }}
           onClick={() => scrollByStep(-1)}
         />
       ) : null}
 
       {canScrollRight ? (
         <ButtonIcon
-          size="medium"
+          size={'large'}
           aria-label={nextAriaLabel}
           className="upload-carousel__arrow upload-carousel__arrow--next"
-          iconProps={{ Component: IconArrowRight, type: 'primary' }}
+          iconProps={{ Component: IconArrowRight }}
           onClick={() => scrollByStep(1)}
         />
       ) : null}

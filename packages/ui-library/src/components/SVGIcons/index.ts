@@ -213,6 +213,8 @@ export * from './IconDismissFilled';
 export * from './IconDocument';
 export * from './IconDocumentAdd';
 export * from './IconDocumentAddFilled';
+export * from './IconDocumentArrowUp';
+export * from './IconDocumentArrowUpFilled';
 export * from './IconDocumentBulletList';
 export * from './IconDocumentBulletListFilled';
 export * from './IconDocumentBulletListMultiple';
