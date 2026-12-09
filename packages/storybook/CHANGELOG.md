@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.16.2](https://github.com/ab-devtools/uilibrary/compare/@ab.uitools/storybook@1.16.1...@ab.uitools/storybook@1.16.2) (2026-12-09)
+
+### Bug Fixes
+
+- ui fixes for upload component ([b2e5045](https://github.com/ab-devtools/uilibrary/commit/b2e504531ad32ed7f7f809b48b1bfb052e276d2e))
+
 ## [1.16.1](https://github.com/ab-devtools/uilibrary/compare/@ab.uitools/storybook@1.16.0...@ab.uitools/storybook@1.16.1) (2026-12-09)
 
 ### Bug Fixes
