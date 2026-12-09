@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [1.16.0](https://github.com/ab-devtools/uilibrary/compare/@ab.uitools/storybook@1.15.3...@ab.uitools/storybook@1.16.0) (2026-12-09)
+
+### Features
+
+- added link row prop to advanced table ([369ae88](https://github.com/ab-devtools/uilibrary/commit/369ae88c09d396787806ed73bac982850ef864ea))
+
 ## [1.15.3](https://github.com/ab-devtools/uilibrary/compare/@ab.uitools/storybook@1.15.2...@ab.uitools/storybook@1.15.3) (2026-12-08)
 
 **Note:** Version bump only for package @ab.uitools/storybook
