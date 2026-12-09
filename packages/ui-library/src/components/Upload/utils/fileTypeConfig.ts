@@ -1,39 +1,33 @@
 import type { TFileTypeConfig } from '../types';
 
-import IconVideo from '../../SVGIcons/IconVideo';
-import IconImage from '../../SVGIcons/IconImage';
-import IconDocumentText from '../../SVGIcons/IconDocumentText';
-import IconDocumentBulletList from '../../SVGIcons/IconDocumentBulletList';
-import IconDocument from '../../SVGIcons/IconDocument';
-import IconAttach from '../../SVGIcons/IconAttach';
+const FILE_ICONS_BASE = `../../../assets/images/files`;
 
 const EXTENSION_MAP: Record<string, TFileTypeConfig> = {
-  pdf: { Icon: IconDocumentText, color: 'danger', label: 'PDF' },
-  doc: { Icon: IconDocumentText, color: 'info', label: 'DOC' },
-  docx: { Icon: IconDocumentText, color: 'info', label: 'DOCX' },
-  xls: { Icon: IconDocumentBulletList, color: 'success', label: 'XLS' },
-  xlsx: { Icon: IconDocumentBulletList, color: 'success', label: 'XLSX' },
-  csv: { Icon: IconDocumentBulletList, color: 'success', label: 'CSV' },
-  ppt: { Icon: IconDocument, color: 'warning', label: 'PPT' },
-  pptx: { Icon: IconDocument, color: 'warning', label: 'PPTX' },
-  txt: { Icon: IconDocumentText, color: 'grey', label: 'TXT' },
-  png: { Icon: IconImage, color: 'discovery', label: 'PNG' },
-  jpg: { Icon: IconImage, color: 'discovery', label: 'JPG' },
-  jpeg: { Icon: IconImage, color: 'discovery', label: 'JPEG' },
-  gif: { Icon: IconImage, color: 'discovery', label: 'GIF' },
-  webp: { Icon: IconImage, color: 'discovery', label: 'WEBP' },
-  svg: { Icon: IconImage, color: 'discovery', label: 'SVG' },
-  heic: { Icon: IconImage, color: 'discovery', label: 'HEIC' },
-  mp4: { Icon: IconVideo, color: 'brand', label: 'MP4' },
-  mov: { Icon: IconVideo, color: 'brand', label: 'MOV' },
-  avi: { Icon: IconVideo, color: 'brand', label: 'AVI' },
-  mkv: { Icon: IconVideo, color: 'brand', label: 'MKV' },
+  pdf: { src: `${FILE_ICONS_BASE}/pdf.svg`, label: 'PDF' },
+  doc: { src: `${FILE_ICONS_BASE}/doc.svg`, label: 'DOC' },
+  docx: { src: `${FILE_ICONS_BASE}/doc.svg`, label: 'DOCX' },
+  xls: { src: `${FILE_ICONS_BASE}/xls.svg`, label: 'XLS' },
+  xlsx: { src: `${FILE_ICONS_BASE}/xls.svg`, label: 'XLSX' },
+  csv: { src: `${FILE_ICONS_BASE}/default.svg`, label: 'CSV' },
+  ppt: { src: `${FILE_ICONS_BASE}/default.svg`, label: 'PPT' },
+  pptx: { src: `${FILE_ICONS_BASE}/default.svg`, label: 'PPTX' },
+  txt: { src: `${FILE_ICONS_BASE}/default.svg`, label: 'TXT' },
+  png: { src: `${FILE_ICONS_BASE}/img.svg`, label: 'PNG' },
+  jpg: { src: `${FILE_ICONS_BASE}/img.svg`, label: 'JPG' },
+  jpeg: { src: `${FILE_ICONS_BASE}/img.svg`, label: 'JPEG' },
+  gif: { src: `${FILE_ICONS_BASE}/img.svg`, label: 'GIF' },
+  webp: { src: `${FILE_ICONS_BASE}/img.svg`, label: 'WEBP' },
+  svg: { src: `${FILE_ICONS_BASE}/img.svg`, label: 'SVG' },
+  heic: { src: `${FILE_ICONS_BASE}/img.svg`, label: 'HEIC' },
+  mp4: { src: `${FILE_ICONS_BASE}/default.svg`, label: 'MP4' },
+  mov: { src: `${FILE_ICONS_BASE}/default.svg`, label: 'MOV' },
+  avi: { src: `${FILE_ICONS_BASE}/default.svg`, label: 'AVI' },
+  mkv: { src: `${FILE_ICONS_BASE}/default.svg`, label: 'MKV' },
 };
 
 const DEFAULT_CONFIG: TFileTypeConfig = {
-  Icon: IconAttach,
-  color: 'grey',
   label: 'FILE',
+  src: `${FILE_ICONS_BASE}/default.svg`,
 };
 
 export const getFileExtension = (name: string): string => {

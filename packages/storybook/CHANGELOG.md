@@ -3,6 +3,13 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.16.1](https://github.com/ab-devtools/uilibrary/compare/@ab.uitools/storybook@1.16.0...@ab.uitools/storybook@1.16.1) (2026-12-09)
+
+### Bug Fixes
+
+- added full size for modals ([72479c1](https://github.com/ab-devtools/uilibrary/commit/72479c165eb305fb2264c40e56db2ea8ea31e78a))
+- fix ([2aeda01](https://github.com/ab-devtools/uilibrary/commit/2aeda01d1cdb22a9ac96eba355f7e81c1c05c000))
+
 # [1.16.0](https://github.com/ab-devtools/uilibrary/compare/@ab.uitools/storybook@1.15.3...@ab.uitools/storybook@1.16.0) (2026-12-09)
 
 ### Features

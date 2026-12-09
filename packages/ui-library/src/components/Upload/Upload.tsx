@@ -9,7 +9,9 @@ import { useUploadFiles } from './hooks';
 import { DEFAULT_ALLOWED_TYPES } from './consts';
 import { AttachmentCard, ScrollableCarousel, UploadIllustration, UploadIllustrationSmall } from './components';
 import { Text } from '../Text';
+import IconDocumentArrowUp from '../SVGIcons/IconDocumentArrowUp';
 import IconAttach from '../SVGIcons/IconAttach';
+import { FramedIcon } from '../FramedIcon';
 import { Button } from '../Button';
 import { Label, ErrorMessage } from '../../helperComponents';
 
@@ -166,25 +168,26 @@ const UploadComponent = (props: TUploadProps): ReactElement => {
           }}
         >
           <div className="upload__dropzone-illustration">
-            {illustration || (dropzoneSize === 'small' ? <UploadIllustrationSmall /> : <UploadIllustration />)}
+            {illustration ||
+              (dropzoneSize === 'small' ? (
+                <FramedIcon
+                  iconProps={{
+                    Component: IconDocumentArrowUp,
+                    type: 'secondary',
+                  }}
+                  className={'upload__framedIcon'}
+                />
+              ) : (
+                <UploadIllustration />
+              ))}
           </div>
 
           <div className="upload__dropzone-content">
-            <Text size="standard" weight="semibold" className="upload__dropzone-title">
-              <span className="upload__dropzone-link">{browseText}</span>
-              {dropZoneText ? (
-                <>
-                  {' '}
-                  <span className="upload__dropzone-hint-inline">{dropZoneText}</span>
-                </>
-              ) : null}
+            <Text size="medium" weight="bold" type={disabled ? 'disabled' : 'primary'}>
+              {browseText} {dropZoneText}
             </Text>
 
-            {dropZoneHint ? (
-              <Text size="small" type="tertiary" className="upload__dropzone-hint">
-                {dropZoneHint}
-              </Text>
-            ) : null}
+            {dropZoneHint ? <Text type={disabled ? 'disabled' : 'tertiary'}>{dropZoneHint}</Text> : null}
           </div>
         </div>
       ) : (
@@ -202,11 +205,7 @@ const UploadComponent = (props: TUploadProps): ReactElement => {
 
       {files.length > 0 ? (
         filesLayout === 'carousel' ? (
-          <ScrollableCarousel
-            className="upload__list upload__list--carousel"
-            prevAriaLabel={prevAriaLabel}
-            nextAriaLabel={nextAriaLabel}
-          >
+          <ScrollableCarousel prevAriaLabel={prevAriaLabel} nextAriaLabel={nextAriaLabel}>
             {files.map((file: TUploadFile) => (
               <AttachmentCard
                 key={file.id}
@@ -227,7 +226,7 @@ const UploadComponent = (props: TUploadProps): ReactElement => {
             ))}
           </ScrollableCarousel>
         ) : (
-          <div className="upload__list upload__list--stack">
+          <div className="upload__list">
             {files.map((file: TUploadFile) => (
               <AttachmentCard
                 key={file.id}

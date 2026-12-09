@@ -3,6 +3,15 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.41.1](https://github.com/ab-ui-tools/ab-ui-tools/compare/@ab.uitools/ui-library@1.41.0...@ab.uitools/ui-library@1.41.1) (2026-12-09)
+
+### Bug Fixes
+
+- added full size for modals ([72479c1](https://github.com/ab-ui-tools/ab-ui-tools/commit/72479c165eb305fb2264c40e56db2ea8ea31e78a))
+- added position props for modals and made ui fixes for confirmation modal ([0d6ea56](https://github.com/ab-ui-tools/ab-ui-tools/commit/0d6ea5654b88ce2fa51aced0a5549a1a0aaed6fc))
+- lint fix ([d09a2a3](https://github.com/ab-ui-tools/ab-ui-tools/commit/d09a2a3c528078fb6da7aafa7e2cd8de01f1a0f1))
+- revert change ([28691cc](https://github.com/ab-ui-tools/ab-ui-tools/commit/28691ccb163d70bb2cf20eb0921b38e9fc971a69))
+
 # [1.41.0](https://github.com/ab-ui-tools/ab-ui-tools/compare/@ab.uitools/ui-library@1.40.3...@ab.uitools/ui-library@1.41.0) (2026-12-09)
 
 ### Features
