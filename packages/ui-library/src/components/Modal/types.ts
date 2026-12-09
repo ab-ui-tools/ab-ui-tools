@@ -17,7 +17,7 @@ export interface TModalPropTypes {
     size?: 'large' | 'small';
   };
   subtitle?: string;
-  size?: 'small' | 'medium' | 'large' | 'xlarge';
+  size?: 'small' | 'medium' | 'large' | 'xlarge' | '2xlarge' | '3xlarge' | 'full';
   buttonProps?: {
     cancel?: TButtonPropTypes;
     confirm?: TButtonPropTypes;
