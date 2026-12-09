@@ -1,4 +1,4 @@
-import type { CSSProperties } from 'react';
+import type { CSSProperties, MouseEvent } from 'react';
 import type { Column, Row, ColumnDef } from '@tanstack/react-table';
 
 import Skeleton from 'react-loading-skeleton';
@@ -77,6 +77,7 @@ export function Table<TData>({
   rowEventsProps,
   activeRowId,
   getRowId,
+  getRowUrl,
   resetExpandedOnPageChange = true,
   rowClassName,
 }: TTableProps<TData>) {
@@ -161,6 +162,18 @@ export function Table<TData>({
   const handleRowDoubleClick = (column: Column<TData>, row: Row<TData>) => {
     if (!isRowActionColumn(column) && onRowDoubleClick) {
       onRowDoubleClick(row);
+    }
+  };
+
+  const isRowLinkColumn = (column: Column<TData>) => !isRowActionColumn(column) && column.id !== ColumnId.Expand;
+
+  const firstRowLinkColumnId = table.getVisibleLeafColumns().find(isRowLinkColumn)?.id;
+
+  const handleRowLinkClick = (event: MouseEvent<HTMLAnchorElement>) => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) {
+      event.stopPropagation();
+    } else if (onRowClick) {
+      event.preventDefault();
     }
   };
 
@@ -274,6 +287,15 @@ export function Table<TData>({
                                     <div className="actions-list__right">
                                       {flexRender(cell.column.columnDef.cell, cell.getContext())}
                                     </div>
+                                  ) : getRowUrl && isRowLinkColumn(cell.column) ? (
+                                    <a
+                                      className="advanced-table__row-link"
+                                      href={getRowUrl(row.original)}
+                                      tabIndex={cell.column.id === firstRowLinkColumnId ? undefined : -1}
+                                      onClick={handleRowLinkClick}
+                                    >
+                                      {flexRender(cell.column.columnDef.cell, cell.getContext())}
+                                    </a>
                                   ) : (
                                     flexRender(cell.column.columnDef.cell, cell.getContext())
                                   )}
