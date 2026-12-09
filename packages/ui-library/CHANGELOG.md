@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.41.2](https://github.com/ab-ui-tools/ab-ui-tools/compare/@ab.uitools/ui-library@1.41.1...@ab.uitools/ui-library@1.41.2) (2026-12-09)
+
+### Bug Fixes
+
+- ui fixes for upload component ([b2e5045](https://github.com/ab-ui-tools/ab-ui-tools/commit/b2e504531ad32ed7f7f809b48b1bfb052e276d2e))
+
 ## [1.41.1](https://github.com/ab-ui-tools/ab-ui-tools/compare/@ab.uitools/ui-library@1.41.0...@ab.uitools/ui-library@1.41.1) (2026-12-09)
 
 ### Bug Fixes
