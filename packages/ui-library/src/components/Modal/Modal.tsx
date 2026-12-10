@@ -108,27 +108,29 @@ export const Modal = (props: TModalPropTypes): ReactElement => {
           transition={{ duration: 0.4 }}
         >
           <div className="modal__container" ref={setContainerRef} {...DESKTOP_ANIMATION}>
-            {titleProps?.title ? (
+            {titleProps?.title || closeIcon ? (
               <div className="modal__header">
-                <div>
-                  <Text
-                    size={titleProps.size}
-                    className={`modal__title-${titleProps.size || 'small'}`}
-                    weight={'bold'}
-                    dataId={dataIdPrefix ? `${dataIdPrefix}-modal-title` : ''}
-                  >
-                    {titleProps.title}
-                  </Text>
-                  {subtitle ? (
+                {titleProps?.title && (
+                  <div>
                     <Text
-                      className={'mt-12'}
-                      type={'secondary'}
+                      size={titleProps.size}
+                      className={`modal__title-${titleProps.size || 'small'}`}
+                      weight={'bold'}
                       dataId={dataIdPrefix ? `${dataIdPrefix}-modal-title` : ''}
                     >
-                      {subtitle}
+                      {titleProps.title}
                     </Text>
-                  ) : null}
-                </div>
+                    {subtitle ? (
+                      <Text
+                        className={'mt-12'}
+                        type={'secondary'}
+                        dataId={dataIdPrefix ? `${dataIdPrefix}-modal-title` : ''}
+                      >
+                        {subtitle}
+                      </Text>
+                    ) : null}
+                  </div>
+                )}
                 {closeIcon ? (
                   <ButtonIcon
                     className={'modal__close ml-16'}
