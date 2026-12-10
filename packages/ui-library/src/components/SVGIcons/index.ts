@@ -194,6 +194,8 @@ export * from './IconCut';
 export * from './IconCutFilled';
 export * from './IconDatabase';
 export * from './IconDatabaseFilled';
+export * from './IconDataHistogram';
+export * from './IconDataHistogramFilled';
 export * from './IconDataPie';
 export * from './IconDataPieFilled';
 export * from './IconDataTrending';
