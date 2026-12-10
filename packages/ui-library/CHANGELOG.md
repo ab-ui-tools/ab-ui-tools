@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.41.6](https://github.com/ab-ui-tools/ab-ui-tools/compare/@ab.uitools/ui-library@1.41.5...@ab.uitools/ui-library@1.41.6) (2026-12-10)
+
+### Bug Fixes
+
+- table header ui issue ([719e361](https://github.com/ab-ui-tools/ab-ui-tools/commit/719e361189141ac53605784686f2fb610118dcd3))
+
 ## [1.41.5](https://github.com/ab-ui-tools/ab-ui-tools/compare/@ab.uitools/ui-library@1.41.4...@ab.uitools/ui-library@1.41.5) (2026-12-10)
 
 ### Bug Fixes
