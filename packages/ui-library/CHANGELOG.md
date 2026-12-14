@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [1.42.0](https://github.com/ab-ui-tools/ab-ui-tools/compare/@ab.uitools/ui-library@1.41.6...@ab.uitools/ui-library@1.42.0) (2026-12-14)
+
+### Features
+
+- added new icon ([03c72ec](https://github.com/ab-ui-tools/ab-ui-tools/commit/03c72ecedbe6af2be9984a104fbcb27b18404868))
+
 ## [1.41.6](https://github.com/ab-ui-tools/ab-ui-tools/compare/@ab.uitools/ui-library@1.41.5...@ab.uitools/ui-library@1.41.6) (2026-12-10)
 
 ### Bug Fixes
