@@ -1,39 +1,38 @@
 import type { TFileTypeConfig } from '../types';
 
-import IconVideo from '../../SVGIcons/IconVideo';
-import IconImage from '../../SVGIcons/IconImage';
-import IconDocumentText from '../../SVGIcons/IconDocumentText';
-import IconDocumentBulletList from '../../SVGIcons/IconDocumentBulletList';
-import IconDocument from '../../SVGIcons/IconDocument';
-import IconAttach from '../../SVGIcons/IconAttach';
+import xlsIcon from '../../../assets/images/files/xls.svg';
+import pdfIcon from '../../../assets/images/files/pdf.svg';
+import imgIcon from '../../../assets/images/files/img.svg';
+import docIcon from '../../../assets/images/files/doc.svg';
+import defaultIcon from '../../../assets/images/files/default.svg';
 
 const EXTENSION_MAP: Record<string, TFileTypeConfig> = {
-  pdf: { Icon: IconDocumentText, color: 'danger', label: 'PDF' },
-  doc: { Icon: IconDocumentText, color: 'info', label: 'DOC' },
-  docx: { Icon: IconDocumentText, color: 'info', label: 'DOCX' },
-  xls: { Icon: IconDocumentBulletList, color: 'success', label: 'XLS' },
-  xlsx: { Icon: IconDocumentBulletList, color: 'success', label: 'XLSX' },
-  csv: { Icon: IconDocumentBulletList, color: 'success', label: 'CSV' },
-  ppt: { Icon: IconDocument, color: 'warning', label: 'PPT' },
-  pptx: { Icon: IconDocument, color: 'warning', label: 'PPTX' },
-  txt: { Icon: IconDocumentText, color: 'grey', label: 'TXT' },
-  png: { Icon: IconImage, color: 'discovery', label: 'PNG' },
-  jpg: { Icon: IconImage, color: 'discovery', label: 'JPG' },
-  jpeg: { Icon: IconImage, color: 'discovery', label: 'JPEG' },
-  gif: { Icon: IconImage, color: 'discovery', label: 'GIF' },
-  webp: { Icon: IconImage, color: 'discovery', label: 'WEBP' },
-  svg: { Icon: IconImage, color: 'discovery', label: 'SVG' },
-  heic: { Icon: IconImage, color: 'discovery', label: 'HEIC' },
-  mp4: { Icon: IconVideo, color: 'brand', label: 'MP4' },
-  mov: { Icon: IconVideo, color: 'brand', label: 'MOV' },
-  avi: { Icon: IconVideo, color: 'brand', label: 'AVI' },
-  mkv: { Icon: IconVideo, color: 'brand', label: 'MKV' },
+  pdf: { src: pdfIcon, label: 'PDF' },
+  doc: { src: docIcon, label: 'DOC' },
+  docx: { src: docIcon, label: 'DOCX' },
+  xls: { src: xlsIcon, label: 'XLS' },
+  xlsx: { src: xlsIcon, label: 'XLSX' },
+  xlsm: { src: xlsIcon, label: 'XLSM' },
+  csv: { src: defaultIcon, label: 'CSV' },
+  ppt: { src: defaultIcon, label: 'PPT' },
+  pptx: { src: defaultIcon, label: 'PPTX' },
+  txt: { src: defaultIcon, label: 'TXT' },
+  png: { src: imgIcon, label: 'PNG' },
+  jpg: { src: imgIcon, label: 'JPG' },
+  jpeg: { src: imgIcon, label: 'JPEG' },
+  gif: { src: imgIcon, label: 'GIF' },
+  webp: { src: imgIcon, label: 'WEBP' },
+  svg: { src: imgIcon, label: 'SVG' },
+  heic: { src: imgIcon, label: 'HEIC' },
+  mp4: { src: defaultIcon, label: 'MP4' },
+  mov: { src: defaultIcon, label: 'MOV' },
+  avi: { src: defaultIcon, label: 'AVI' },
+  mkv: { src: defaultIcon, label: 'MKV' },
 };
 
 const DEFAULT_CONFIG: TFileTypeConfig = {
-  Icon: IconAttach,
-  color: 'grey',
   label: 'FILE',
+  src: defaultIcon,
 };
 
 export const getFileExtension = (name: string): string => {

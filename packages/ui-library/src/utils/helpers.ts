@@ -68,8 +68,21 @@ export const uniqueFiles = (files: File[]): File[] =>
     return index === self.findIndex(f => f.name === file.name);
   });
 
-export const checkIsAllowedTypes = (allowedTypes: string, mimeType: string): boolean => {
-  return allowedTypes.includes(mimeType);
+export const checkIsAllowedTypes = (allowedTypes: string, mimeType: string, fileName = ''): boolean => {
+  if (allowedTypes.includes(mimeType)) return true;
+
+  const type = mimeType.toLowerCase();
+  const name = fileName.toLowerCase();
+
+  return allowedTypes
+    .split(',')
+    .map(rule => rule.trim().toLowerCase())
+    .some(rule => {
+      if (rule === '*' || rule === '*/*') return true;
+      if (rule.startsWith('.')) return name.endsWith(rule);
+      if (rule.endsWith('/*')) return type.startsWith(rule.slice(0, -1));
+      return rule === type;
+    });
 };
 
 export const getStringWidth = (text: string, fontSize: number): number => {

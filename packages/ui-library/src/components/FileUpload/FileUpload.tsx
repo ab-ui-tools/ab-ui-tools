@@ -68,7 +68,7 @@ export const FileUpload = (props: TFileUploadProps): JSX.Element | null => {
       return !(fileAllowedSize && !checkIsAllowedFileSize(fileAllowedSize, file.size));
     });
     const allowedFilesByExtension = selectedFiles.filter(file => {
-      return !(allowedTypes && !checkIsAllowedTypes(allowedTypes, file.type));
+      return !(allowedTypes && !checkIsAllowedTypes(allowedTypes, file.type, file.name));
     });
 
     if (allowedFilesByExtension.length !== selectedFiles.length) {

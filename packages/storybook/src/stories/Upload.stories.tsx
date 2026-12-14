@@ -5,11 +5,11 @@ import type { TUploadError, TUploadFile, TUploadProps } from '@ab.uitools/ui-lib
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { AttachmentCard, ScrollableCarousel, Upload as _Upload } from '@ab.uitools/ui-library/components/Upload';
 import { UploadFileStatus, generateFileId } from '@ab.uitools/ui-library/components/Upload';
+import { Text } from '@ab.uitools/ui-library/components/Text';
 import IconSend from '@ab.uitools/ui-library/components/SVGIcons/IconSend';
 import IconInfo from '@ab.uitools/ui-library/components/SVGIcons/IconInfo';
 import IconAttach from '@ab.uitools/ui-library/components/SVGIcons/IconAttach';
 import { Input } from '@ab.uitools/ui-library/components/Input';
-import { ButtonIcon } from '@ab.uitools/ui-library/components/ButtonIcon';
 import { Button } from '@ab.uitools/ui-library/components/Button';
 
 type TUploadStoryArgs = TUploadProps & {
@@ -314,7 +314,9 @@ export const ChatComposer = (): JSX.Element => {
 
   return (
     <div style={{ width: 900, padding: 20 }}>
-      <h4 style={{ margin: '0 0 16px', fontWeight: 700 }}>Default position</h4>
+      <Text size={'medium'} weight={'bold'} className={'mb-16'}>
+        Default position
+      </Text>
 
       <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
         <div style={{ flex: 1 }}>
@@ -326,16 +328,14 @@ export const ChatComposer = (): JSX.Element => {
           />
         </div>
 
-        <ButtonIcon
-          size="medium"
+        <Button
+          type={'secondary'}
           aria-label="Կցել ֆայլ"
           iconProps={{ Component: IconAttach, type: 'tertiary' }}
           onClick={openFileDialog}
         />
 
         <Button
-          type="primary"
-          size="medium"
           disabled={!canSend}
           iconProps={{ Component: IconSend, type: 'primary' }}
           aria-label="Ուղարկել"
@@ -346,7 +346,7 @@ export const ChatComposer = (): JSX.Element => {
       </div>
 
       {files.length > 0 ? (
-        <div style={{ marginTop: 12 }}>
+        <div className={'mt-16'}>
           <ScrollableCarousel prevAriaLabel="Նախորդ" nextAriaLabel="Հաջորդ">
             {files.map(file => (
               <AttachmentCard

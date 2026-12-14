@@ -54,6 +54,7 @@ export type TTableProps<TData> = {
   onColumnSizing?: (state: TColumnSizingState) => void;
   onPaginationChange?: (state: TPaginationState) => void;
   getRowId?: (row: TData) => string;
+  getRowUrl?: (row: TData) => string;
   resetExpandedOnPageChange?: boolean;
   rowClassName?: (row: Row<TData>) => string | undefined;
 };

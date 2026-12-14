@@ -3,6 +3,59 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.16.6](https://github.com/ab-devtools/uilibrary/compare/@ab.uitools/storybook@1.16.5...@ab.uitools/storybook@1.16.6) (2026-12-10)
+
+**Note:** Version bump only for package @ab.uitools/storybook
+
+## [1.16.5](https://github.com/ab-devtools/uilibrary/compare/@ab.uitools/storybook@1.16.4...@ab.uitools/storybook@1.16.5) (2026-12-10)
+
+**Note:** Version bump only for package @ab.uitools/storybook
+
+## [1.16.4](https://github.com/ab-devtools/uilibrary/compare/@ab.uitools/storybook@1.16.3...@ab.uitools/storybook@1.16.4) (2026-12-09)
+
+**Note:** Version bump only for package @ab.uitools/storybook
+
+## [1.16.3](https://github.com/ab-devtools/uilibrary/compare/@ab.uitools/storybook@1.16.2...@ab.uitools/storybook@1.16.3) (2026-12-09)
+
+**Note:** Version bump only for package @ab.uitools/storybook
+
+## [1.16.2](https://github.com/ab-devtools/uilibrary/compare/@ab.uitools/storybook@1.16.1...@ab.uitools/storybook@1.16.2) (2026-12-09)
+
+### Bug Fixes
+
+- ui fixes for upload component ([b2e5045](https://github.com/ab-devtools/uilibrary/commit/b2e504531ad32ed7f7f809b48b1bfb052e276d2e))
+
+## [1.16.1](https://github.com/ab-devtools/uilibrary/compare/@ab.uitools/storybook@1.16.0...@ab.uitools/storybook@1.16.1) (2026-12-09)
+
+### Bug Fixes
+
+- added full size for modals ([72479c1](https://github.com/ab-devtools/uilibrary/commit/72479c165eb305fb2264c40e56db2ea8ea31e78a))
+- fix ([2aeda01](https://github.com/ab-devtools/uilibrary/commit/2aeda01d1cdb22a9ac96eba355f7e81c1c05c000))
+
+# [1.16.0](https://github.com/ab-devtools/uilibrary/compare/@ab.uitools/storybook@1.15.3...@ab.uitools/storybook@1.16.0) (2026-12-09)
+
+### Features
+
+- added link row prop to advanced table ([369ae88](https://github.com/ab-devtools/uilibrary/commit/369ae88c09d396787806ed73bac982850ef864ea))
+
+## [1.15.3](https://github.com/ab-devtools/uilibrary/compare/@ab.uitools/storybook@1.15.2...@ab.uitools/storybook@1.15.3) (2026-12-08)
+
+**Note:** Version bump only for package @ab.uitools/storybook
+
+## [1.15.2](https://github.com/ab-devtools/uilibrary/compare/@ab.uitools/storybook@1.15.1...@ab.uitools/storybook@1.15.2) (2026-12-01)
+
+**Note:** Version bump only for package @ab.uitools/storybook
+
+## [1.15.1](https://github.com/ab-devtools/uilibrary/compare/@ab.uitools/storybook@1.15.0...@ab.uitools/storybook@1.15.1) (2026-11-30)
+
+**Note:** Version bump only for package @ab.uitools/storybook
+
+# [1.15.0](https://github.com/ab-devtools/uilibrary/compare/@ab.uitools/storybook@1.14.13...@ab.uitools/storybook@1.15.0) (2026-11-30)
+
+### Features
+
+- new input fields components ([cbc4ae5](https://github.com/ab-devtools/uilibrary/commit/cbc4ae59a7c14fd4befba0a2216fd4f4d283a7cb))
+
 ## [1.14.13](https://github.com/ab-devtools/uilibrary/compare/@ab.uitools/storybook@1.14.12...@ab.uitools/storybook@1.14.13) (2026-11-24)
 
 ### Bug Fixes

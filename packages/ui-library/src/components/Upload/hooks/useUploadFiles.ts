@@ -54,7 +54,7 @@ export const useUploadFiles = ({
       const accepted: File[] = [];
 
       candidates.forEach(file => {
-        if (allowedTypes && !checkIsAllowedTypes(allowedTypes, file.type)) {
+        if (allowedTypes && !checkIsAllowedTypes(allowedTypes, file.type, file.name)) {
           byType.push(file);
           return;
         }

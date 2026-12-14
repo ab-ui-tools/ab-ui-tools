@@ -1,22 +1,25 @@
 @use "../helpers/mixin";
 
 .upload {
-  --ds-upload-gap: var(--ds-space-12);
+  $this: &;
 
-  --ds-upload-dropzone-min-height: 280px;
-  --ds-upload-dropzone-padding: var(--ds-space-32) var(--ds-space-24);
-  --ds-upload-dropzone-radius: var(--ds-border-radius-lg);
-  --ds-upload-dropzone-border: 1.5px dashed var(--ds-color-border-secondary);
-  --ds-upload-dropzone-border-hover: 1.5px dashed
-    var(--ds-color-border-brand-dark);
-  --ds-upload-dropzone-bg: var(--ds-color-bg-container-lighter);
-  --ds-upload-dropzone-bg-hover: var(--ds-color-bg-container-light);
+
+  --ds-upload-dropzone-min-height: 218px;
+  --ds-upload-dropzone-padding: var(--ds-space-24);
+  --ds-upload-dropzone-radius: var(--ds-border-radius-3xl);
+  --ds-upload-dropzone-border: 1px dashed var(--ds-color-border-tertiary);
+  --ds-upload-dropzone-border-hover: 1px dashed var(--ds-color-border-info-dark);
+  --ds-upload-dropzone-bg: rgba(0, 0, 0, 0.02);
+  --ds-upload-dropzone-bg-hover: var(--ds-color-bg-info-extra-light);
   --ds-upload-dropzone-bg-dragging: #c1defc;
+  --ds-upload-dropzone-gap: var(--ds-space-16);
+
+  --ds-upload-items-margin: var(--ds-space-20) 0 0;
+  --ds-upload-items-gap: var(--ds-space-12);
 
   @include mixin.flexbox;
   @include mixin.flex-direction(column);
   width: 100%;
-  gap: var(--ds-upload-gap);
 
   &__native-input {
     position: absolute;
@@ -35,32 +38,57 @@
     @include mixin.flex-direction(column);
     @include mixin.align-items(center);
     @include mixin.justify-content(center);
-    gap: var(--ds-space-16);
-
     min-height: var(--ds-upload-dropzone-min-height);
     padding: var(--ds-upload-dropzone-padding);
     border: var(--ds-upload-dropzone-border);
     border-radius: var(--ds-upload-dropzone-radius);
     background-color: var(--ds-upload-dropzone-bg);
+    gap: var(--ds-upload-dropzone-gap);
     cursor: pointer;
     outline: none;
     text-align: center;
-    transition:
-      background-color 0.2s ease,
-      border-color 0.2s ease;
+    transition: background-color 0.2s ease,
+    border-color 0.2s ease;
 
     &:hover:not(#{&}--disabled) {
       background-color: var(--ds-upload-dropzone-bg-hover);
       border: var(--ds-upload-dropzone-border-hover);
 
-      .upload__dropzone-link {
-        color: var(--ds-color-text-brand-light);
-      }
-    }
+      #{$this}__illustration {
+        rect.rect-stroke {
+          stroke: var(--ds-color-border-info-light);
+        }
 
-    &:focus-visible {
-      border: var(--ds-upload-dropzone-border-hover);
-      box-shadow: 0 0 0 3px var(--ds-color-bg-brand-lighter);
+        g {
+          path {
+            &:first-child {
+              fill: var(--blue-50);
+            }
+
+            &:nth-child(2) {
+              fill: var(--blue-200);
+            }
+          }
+
+          & + rect {
+            fill: var(--blue-50);
+
+            & + rect {
+              fill: var(--blue-50);
+            }
+          }
+        }
+      }
+
+      #{$this}__framedIcon {
+        background-color: var(--ds-color-bg-info-lighter) !important;
+
+        svg {
+          path {
+            fill: var(--ds-color-icon-info-light) !important;
+          }
+        }
+      }
     }
 
     &--dragging {
@@ -74,84 +102,46 @@
     }
 
     &--small {
+      --ds-upload-dropzone-padding: var(--ds-space-20);
+
       @include mixin.flex-direction(row);
       @include mixin.align-items(center);
       @include mixin.justify-content(flex-start);
       min-height: auto;
-      padding: var(--ds-space-16) var(--ds-space-20);
       gap: var(--ds-space-16);
       text-align: left;
 
-      .upload__dropzone-illustration {
-        flex-shrink: 0;
-      }
-
-      .upload__dropzone-content {
+      #{$this}__dropzone-content {
         @include mixin.align-items(flex-start);
-        text-align: left;
-        gap: var(--ds-space-4);
+        gap: var(--ds-space-8);
       }
     }
   }
 
-  &__dropzone-illustration {
-    @include mixin.flexbox;
-    @include mixin.align-items(center);
-    @include mixin.justify-content(center);
-    pointer-events: none;
-  }
 
   &__illustration {
     display: block;
-    width: 244px;
-    max-width: 100%;
-    height: auto;
-    aspect-ratio: 244 / 174;
+    filter: drop-shadow(0px 0 20px rgba(78, 78, 78, 0.1));
+  }
 
-    &--small {
-      width: 48px;
-      height: 48px;
-      aspect-ratio: 1;
-    }
+
+  &__framedIcon {
+    transition: background-color 0.2s ease;
   }
 
   &__dropzone-content {
     @include mixin.flexbox;
     @include mixin.flex-direction(column);
     @include mixin.align-items(center);
-    gap: var(--ds-space-8);
-    pointer-events: none;
-  }
-
-  &__dropzone-title {
-    margin: 0;
-    color: var(--ds-color-text-primary);
-  }
-
-  &__dropzone-link {
-    text-decoration: underline;
-    text-underline-offset: 3px;
-    color: var(--ds-color-text-primary);
-    transition: color 0.2s ease;
-  }
-
-  &__dropzone-hint-inline {
-    color: var(--ds-color-text-secondary);
-    font-weight: 400;
-  }
-
-  &__dropzone-hint {
-    margin: 0;
+    gap: var(--ds-space-10);
   }
 
   &__list {
+    @include mixin.flexbox;
+    @include mixin.flex-direction(column);
+    gap: var(--ds-upload-items-gap);
+    margin: var(--ds-upload-items-margin);
     width: 100%;
-
-    &--stack {
-      @include mixin.flexbox;
-      @include mixin.flex-direction(column);
-      gap: var(--ds-space-8);
-    }
   }
 
   &__helper {
@@ -168,9 +158,8 @@
 }
 
 .upload-carousel {
-  --ds-upload-carousel-gap: var(--ds-space-8);
-  --ds-upload-carousel-arrow-size: var(--ds-size-32);
-  --ds-upload-carousel-arrow-offset: var(--ds-space-4);
+  --ds-upload-carousel-gap: var(--ds-space-12);
+  --ds-upload-carousel-arrow-offset: var(--ds-space-16);
 
   position: relative;
   width: 100%;
@@ -184,25 +173,13 @@
     scroll-behavior: smooth;
     padding-bottom: var(--ds-space-4);
 
+    .attachment-card {
+      max-width: 312px;
+    }
+
     &::-webkit-scrollbar {
-      height: 6px;
+      height: 0 !important;
     }
-
-    &::-webkit-scrollbar-track {
-      background: transparent;
-    }
-
-    &::-webkit-scrollbar-thumb {
-      background: var(--ds-color-bg-container-dark);
-      border-radius: 3px;
-    }
-
-    &::-webkit-scrollbar-thumb:hover {
-      background: var(--ds-color-bg-container-darker);
-    }
-
-    scrollbar-width: thin;
-    scrollbar-color: var(--ds-color-bg-container-dark) transparent;
   }
 
   &__arrow {
@@ -210,38 +187,43 @@
     top: calc(50% - var(--ds-space-4));
     transform: translateY(-50%);
     z-index: 2;
+    border: 1px solid var(--ds-color-border-quintary);
     background-color: var(--ds-color-bg-white);
-    border-radius: 50%;
-    box-shadow: 0 2px 8px rgb(0 0 0 / 12%);
+    border-radius: var(--ds-border-radius-full);
+    box-shadow: 0 0 28px 2px #4E4E4E29;
 
     &--prev {
-      left: var(--ds-upload-carousel-arrow-offset);
+      left: calc(var(--ds-upload-carousel-arrow-offset) * -1);
     }
 
     &--next {
-      right: var(--ds-upload-carousel-arrow-offset);
+      right: calc(var(--ds-upload-carousel-arrow-offset) * -1);
     }
   }
 }
 
 .attachment-card {
-  --ds-attachment-card-width: 260px;
-  --ds-attachment-card-padding: var(--ds-space-12);
-  --ds-attachment-card-radius: var(--ds-border-radius-md);
-  --ds-attachment-card-border: 1px solid var(--ds-color-border-tertiary);
-  --ds-attachment-card-bg: var(--ds-color-bg-white);
-  --ds-attachment-card-bg-hover: var(--ds-color-bg-container-lighter);
+  $this: &;
+
+  --ds-attachment-card-width: 100%;
+  --ds-attachment-card-padding: var(--ds-space-8) var(--ds-space-12);
+  --ds-attachment-card-radius: var(--ds-border-radius-xl);
+  --ds-attachment-card-border: 1px solid var(--ds-color-border-quintary);
+  --ds-attachment-card-bg: rgba(0, 0, 0, 0.02);
+  --ds-attachment-card-bg-hover: rgba(0, 0, 0, 0.05);
+  --ds-attachment-card-bg-pressed: rgba(0, 0, 0, 0.08);
 
   --ds-attachment-card-icon-size: var(--ds-size-32);
   --ds-attachment-card-icon-radius: var(--ds-border-radius-sm);
 
-  --ds-attachment-card-progress-height: 4px;
-  --ds-attachment-card-progress-track: var(--ds-color-bg-container-dark);
-  --ds-attachment-card-progress-fill: var(--ds-color-bg-success);
+  --ds-attachment-card-progress-height: 6px;
+
+  --ds-attachment-card-status-gap: var(--ds-space-6);
+  --ds-attachment-card-actions-gap: var(--ds-space-8);
 
   @include mixin.flexbox;
   @include mixin.align-items(center);
-  gap: var(--ds-space-8);
+  gap: var(--ds-space-10);
 
   flex-shrink: 0;
   width: var(--ds-attachment-card-width);
@@ -249,19 +231,17 @@
   border: var(--ds-attachment-card-border);
   border-radius: var(--ds-attachment-card-radius);
   background-color: var(--ds-attachment-card-bg);
-  transition:
-    background-color 0.2s ease,
-    border-color 0.2s ease;
+  transition: background-color 0.2s ease,
+  border-color 0.2s ease;
 
-  &--full-width {
-    width: 100%;
-  }
-
-  &--interactive {
-    cursor: pointer;
-
+  &:not(#{$this}--disabled) {
     &:hover {
+      cursor: pointer;
       background-color: var(--ds-attachment-card-bg-hover);
+    }
+
+    &:focus-visible {
+      background-color: var(--ds-attachment-card-bg-pressed);
     }
   }
 
@@ -272,7 +252,6 @@
 
   &--error {
     border-color: var(--ds-color-border-danger-dark);
-    background-color: var(--ds-color-bg-danger-extra-light);
   }
 
   &__icon {
@@ -281,7 +260,6 @@
     @include mixin.justify-content(center);
     flex-shrink: 0;
     width: var(--ds-attachment-card-icon-size);
-    height: var(--ds-attachment-card-icon-size);
     border-radius: var(--ds-attachment-card-icon-radius);
 
     &--brand {
@@ -318,7 +296,7 @@
     @include mixin.flex-direction(column);
     flex: 1;
     min-width: 0;
-    gap: var(--ds-space-4);
+    gap: var(--ds-space-2);
   }
 
   &__name {
@@ -335,13 +313,17 @@
     .attachment-card--uploading & {
       flex-wrap: nowrap;
     }
+
+    &__text {
+      font-size: var(--font-size-13);
+    }
   }
 
-  &__size {
+  &__file-size {
     position: relative;
-    padding-right: var(--ds-space-8);
+    padding-right: var(--ds-space-12);
 
-    .attachment-card--uploading &::after {
+    &::after {
       content: "";
       position: absolute;
       top: 50%;
@@ -349,39 +331,27 @@
       width: 3px;
       height: 3px;
       border-radius: 50%;
-      background-color: var(--ds-color-bg-container-darker);
+      background-color: var(--ds-color-icon-quaternary);
       transform: translateY(-50%);
     }
   }
 
   &__progress {
-    position: relative;
+    --ds-progress-linear-size-lg: var(--ds-attachment-card-progress-height);
     flex: 1;
-    min-width: 80px;
-    height: var(--ds-attachment-card-progress-height);
-    border-radius: calc(var(--ds-attachment-card-progress-height) / 2);
-    background-color: var(--ds-attachment-card-progress-track);
-    overflow: hidden;
-  }
-
-  &__progress-fill {
-    display: block;
-    height: 100%;
-    border-radius: inherit;
-    background-color: var(--ds-attachment-card-progress-fill);
-    transition: width 0.2s ease;
   }
 
   &__status {
     @include mixin.flexbox;
     @include mixin.align-items(center);
-    gap: var(--ds-space-4);
+    gap: var(--ds-attachment-card-status-gap);
+
   }
 
   &__actions {
     @include mixin.flexbox;
     @include mixin.align-items(center);
-    gap: var(--ds-space-4);
+    gap: var(--ds-attachment-card-actions-gap);
     flex-shrink: 0;
   }
 

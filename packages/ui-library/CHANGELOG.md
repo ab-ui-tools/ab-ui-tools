@@ -3,6 +3,76 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.41.6](https://github.com/ab-ui-tools/ab-ui-tools/compare/@ab.uitools/ui-library@1.41.5...@ab.uitools/ui-library@1.41.6) (2026-12-10)
+
+### Bug Fixes
+
+- table header ui issue ([719e361](https://github.com/ab-ui-tools/ab-ui-tools/commit/719e361189141ac53605784686f2fb610118dcd3))
+
+## [1.41.5](https://github.com/ab-ui-tools/ab-ui-tools/compare/@ab.uitools/ui-library@1.41.4...@ab.uitools/ui-library@1.41.5) (2026-12-10)
+
+### Bug Fixes
+
+- modal header close icon without title ([22ad929](https://github.com/ab-ui-tools/ab-ui-tools/commit/22ad929d3994e2254a0cffb64967f464ed38ed4d))
+
+## [1.41.4](https://github.com/ab-ui-tools/ab-ui-tools/compare/@ab.uitools/ui-library@1.41.3...@ab.uitools/ui-library@1.41.4) (2026-12-09)
+
+### Bug Fixes
+
+- upload and attach issue ([c633594](https://github.com/ab-ui-tools/ab-ui-tools/commit/c633594f6c29f0c6d01fcfea0f66f95a8c1cd4e8))
+
+## [1.41.3](https://github.com/ab-ui-tools/ab-ui-tools/compare/@ab.uitools/ui-library@1.41.2...@ab.uitools/ui-library@1.41.3) (2026-12-09)
+
+### Bug Fixes
+
+- fix for side sheet component mobile view ([9d59981](https://github.com/ab-ui-tools/ab-ui-tools/commit/9d599819b147b2d2311a07411897125a1eee0b84))
+
+## [1.41.2](https://github.com/ab-ui-tools/ab-ui-tools/compare/@ab.uitools/ui-library@1.41.1...@ab.uitools/ui-library@1.41.2) (2026-12-09)
+
+### Bug Fixes
+
+- ui fixes for upload component ([b2e5045](https://github.com/ab-ui-tools/ab-ui-tools/commit/b2e504531ad32ed7f7f809b48b1bfb052e276d2e))
+
+## [1.41.1](https://github.com/ab-ui-tools/ab-ui-tools/compare/@ab.uitools/ui-library@1.41.0...@ab.uitools/ui-library@1.41.1) (2026-12-09)
+
+### Bug Fixes
+
+- added full size for modals ([72479c1](https://github.com/ab-ui-tools/ab-ui-tools/commit/72479c165eb305fb2264c40e56db2ea8ea31e78a))
+- added position props for modals and made ui fixes for confirmation modal ([0d6ea56](https://github.com/ab-ui-tools/ab-ui-tools/commit/0d6ea5654b88ce2fa51aced0a5549a1a0aaed6fc))
+- lint fix ([d09a2a3](https://github.com/ab-ui-tools/ab-ui-tools/commit/d09a2a3c528078fb6da7aafa7e2cd8de01f1a0f1))
+- revert change ([28691cc](https://github.com/ab-ui-tools/ab-ui-tools/commit/28691ccb163d70bb2cf20eb0921b38e9fc971a69))
+
+# [1.41.0](https://github.com/ab-ui-tools/ab-ui-tools/compare/@ab.uitools/ui-library@1.40.3...@ab.uitools/ui-library@1.41.0) (2026-12-09)
+
+### Features
+
+- added link row prop to advanced table ([369ae88](https://github.com/ab-ui-tools/ab-ui-tools/commit/369ae88c09d396787806ed73bac982850ef864ea))
+
+## [1.40.3](https://github.com/ab-ui-tools/ab-ui-tools/compare/@ab.uitools/ui-library@1.40.2...@ab.uitools/ui-library@1.40.3) (2026-12-08)
+
+### Bug Fixes
+
+- remove additional background from items in mobile ([7aacb14](https://github.com/ab-ui-tools/ab-ui-tools/commit/7aacb144ca77b6fde9517ea725b50ecb1a873701))
+
+## [1.40.2](https://github.com/ab-ui-tools/ab-ui-tools/compare/@ab.uitools/ui-library@1.40.1...@ab.uitools/ui-library@1.40.2) (2026-12-01)
+
+### Bug Fixes
+
+- action column ui issue in safary ([b9cb13a](https://github.com/ab-ui-tools/ab-ui-tools/commit/b9cb13a5d31e69b68a6c15e0ab320436e20bc684))
+
+## [1.40.1](https://github.com/ab-ui-tools/ab-ui-tools/compare/@ab.uitools/ui-library@1.40.0...@ab.uitools/ui-library@1.40.1) (2026-11-30)
+
+### Bug Fixes
+
+- react calendar active start date issue ([b336adb](https://github.com/ab-ui-tools/ab-ui-tools/commit/b336adb9b6625b17316b52104aa7d321650e98a2))
+
+# [1.40.0](https://github.com/ab-ui-tools/ab-ui-tools/compare/@ab.uitools/ui-library@1.39.3...@ab.uitools/ui-library@1.40.0) (2026-11-30)
+
+### Features
+
+- new input fields components ([3513199](https://github.com/ab-ui-tools/ab-ui-tools/commit/3513199f9cb6e5a0cae8bfb26c7536859c5b02b6))
+- new input fields components ([cbc4ae5](https://github.com/ab-ui-tools/ab-ui-tools/commit/cbc4ae59a7c14fd4befba0a2216fd4f4d283a7cb))
+
 ## [1.39.3](https://github.com/ab-ui-tools/ab-ui-tools/compare/@ab.uitools/ui-library@1.39.2...@ab.uitools/ui-library@1.39.3) (2026-11-24)
 
 ### Bug Fixes

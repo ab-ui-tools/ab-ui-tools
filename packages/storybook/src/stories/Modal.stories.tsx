@@ -11,7 +11,7 @@ export default {
   component: _Modal,
   argTypes: {
     size: {
-      options: ['3xlarge', '2xlarge', 'xlarge', 'large', 'medium', 'small'],
+      options: ['full', '3xlarge', '2xlarge', 'xlarge', 'large', 'medium', 'small'],
       control: { type: 'radio' },
     },
     position: {
@@ -82,6 +82,7 @@ const ModalConfirmationTemplate: StoryFn<TModalConfirmationPropTypes> = args => 
           closeModal();
           console.log('submit');
         }}
+        isFooterInline={false}
         buttonProps={{
           confirm: {
             buttonText: 'Delete the card',

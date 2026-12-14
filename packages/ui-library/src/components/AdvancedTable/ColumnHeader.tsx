@@ -54,7 +54,7 @@ export function ColumnHeader<TData>({ header, pinnedStyles }: DraggableColumnHea
             {flexRender(header.column.columnDef.header, header.getContext())}
           </Text>
         </div>
-        <span className="ml-4">
+        <span className="ml-4 mr-4">
           {header.column.getCanSort() &&
             (header.column.getIsSorted() === 'asc' ? (
               <IconArrowUp size="xsmall" />

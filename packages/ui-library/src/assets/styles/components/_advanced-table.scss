@@ -187,8 +187,6 @@
           padding: var(--ds-space-0);
           width: 0 !important;
           min-width: initial !important;
-          @include mixin.flexbox;
-          @include mixin.align-items(center);
         }
         &.active,
         &:not(.advanced-table__expanded-row):hover {
@@ -201,12 +199,6 @@
                 @include mixin.flexbox;
               }
             }
-          }
-
-          .action-column {
-            padding: var(--ds-space-0);
-            @include mixin.flexbox;
-            @include mixin.align-items(center);
           }
 
           .pinned-cell {
@@ -300,6 +292,23 @@
     width: var(--ds-size-32);
     height: var(--ds-size-32);
     flex-shrink: 0;
+  }
+
+  &__row-link {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+
+    &:not(:focus-visible) {
+      outline: 0;
+    }
+
+    &::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+    }
   }
 
   &__expanded-row {

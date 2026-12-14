@@ -25,10 +25,11 @@ export const DesktopView = ({
   maxYear,
   minYear,
   formatShortWeekday,
+  startDate,
   ...props
 }: IDesktopViewProp) => {
   const didInitScrollRef = useRef<boolean>(false);
-  const [activeStartDate, setActiveStartDate] = useState<Date>(new Date());
+  const [activeStartDate, setActiveStartDate] = useState<Date>(startOfMonth(startDate ?? new Date()));
   const nextMonthStartDate = startOfMonth(addMonths(activeStartDate, 1));
 
   const handleMonthChange = (month?: TItemValue) => {
@@ -71,7 +72,7 @@ export const DesktopView = ({
   };
 
   const getSelectedMonth = (): Date => {
-    let target: Date = startOfMonth(new Date());
+    let target: Date = startOfMonth(startDate ?? new Date());
 
     if (!didInitScrollRef.current) {
       if (selectedValue instanceof Date) {
@@ -96,7 +97,7 @@ export const DesktopView = ({
     const date = getSelectedMonth();
     didInitScrollRef.current = true;
     setActiveStartDate(startOfMonth(date));
-  }, [selectedValue, draftValue, draftRange]);
+  }, [selectedValue, draftValue, draftRange, startDate?.getTime()]);
 
   return (
     <div className="desktop-calendar">
