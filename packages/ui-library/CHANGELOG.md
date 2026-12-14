@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.42.1](https://github.com/ab-ui-tools/ab-ui-tools/compare/@ab.uitools/ui-library@1.42.0...@ab.uitools/ui-library@1.42.1) (2026-12-14)
+
+### Bug Fixes
+
+- change modals default position ([e334170](https://github.com/ab-ui-tools/ab-ui-tools/commit/e334170aa17887c176651d050be4eb51bc2eac12))
+
 # [1.42.0](https://github.com/ab-ui-tools/ab-ui-tools/compare/@ab.uitools/ui-library@1.41.6...@ab.uitools/ui-library@1.42.0) (2026-12-14)
 
 ### Features
