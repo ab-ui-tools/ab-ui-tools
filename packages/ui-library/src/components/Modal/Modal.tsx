@@ -40,7 +40,7 @@ export const Modal = (props: TModalPropTypes): ReactElement => {
     onClose,
     onSubmit,
     titleProps,
-    position = 'top',
+    position = 'center',
     subtitle,
     closeIcon,
     className = '',
