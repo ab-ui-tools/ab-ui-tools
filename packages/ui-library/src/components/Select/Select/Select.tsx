@@ -224,15 +224,17 @@ export const Select = (props: TSingleSelectPropTypes): JSX.Element | null => {
     setSelectedOption(null);
     setSearchValue(getFormatedValue(e.target.value));
   };
-  const { hasBottomSpace } = useGetHasBottomSpace({
+  const { hasBottomSpace, bottomSpace } = useGetHasBottomSpace({
     element: dropdownRef,
     input: inputRef.current,
   });
+  const isMoreSpaceBelow = bottomSpace >= top - DROPDOWN_AND_INPUT_GAP;
+  const isOpenedBelow = hasBottomSpace || isMoreSpaceBelow;
 
   useChangePositionsOnScroll({
     parentElement: inputRef?.current,
     childElement: dropdownRef,
-    hasBottomSpace,
+    hasBottomSpace: isOpenedBelow,
   });
 
   useHideOnResize(closeDropdown);
@@ -314,9 +316,10 @@ export const Select = (props: TSingleSelectPropTypes): JSX.Element | null => {
           style={{
             left,
             width,
-            ...(hasBottomSpace
+            ...(isOpenedBelow
               ? {
                   top: bottom,
+                  maxHeight: isMoreSpaceBelow ? bottomSpace - DROPDOWN_AND_INPUT_GAP : undefined,
                 }
               : {
                   bottom: window.innerHeight - top + DROPDOWN_AND_INPUT_GAP,
