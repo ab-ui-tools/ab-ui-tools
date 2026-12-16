@@ -23,12 +23,15 @@
   @include mixin.flexbox;
   @include mixin.align-items(center);
   position: fixed;
+  top: 0;
+  left: 0;
   color: var(--ds-tooltip-color);
   background-color: var(--ds-tooltip-bg);
   filter: var(--ds-tooltip-shadow);
   max-width: var(--ds-tooltip-max-width);
   padding: var(--ds-tooltip-padding);
   z-index: 9999;
+  pointer-events: none;
 
   &__arrow {
     position: absolute;
