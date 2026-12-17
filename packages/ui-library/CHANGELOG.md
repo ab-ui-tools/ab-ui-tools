@@ -3,6 +3,13 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.42.2](https://github.com/ab-ui-tools/ab-ui-tools/compare/@ab.uitools/ui-library@1.42.1...@ab.uitools/ui-library@1.42.2) (2026-12-17)
+
+### Bug Fixes
+
+- rewrite tooltip positioning for zoom, edges, modals and keyboard ([32e51ed](https://github.com/ab-ui-tools/ab-ui-tools/commit/32e51ed23a2c1a2f395c1c2c8f3ccc11e9ca477f))
+- rewrite tooltip positioning for zoom, edges, modals and keyboard ([6f2041b](https://github.com/ab-ui-tools/ab-ui-tools/commit/6f2041b4642b80b85fe9d54beb5684ac80822b80))
+
 ## [1.42.1](https://github.com/ab-ui-tools/ab-ui-tools/compare/@ab.uitools/ui-library@1.42.0...@ab.uitools/ui-library@1.42.1) (2026-12-14)
 
 ### Bug Fixes
