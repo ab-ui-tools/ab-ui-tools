@@ -110,10 +110,11 @@ export function ColumnSettings<T>({
                   ) : (
                     text
                   );
+                  const optionId = `column-settings-${column.id}`;
                   return (
-                    <div key={column.id} className={'column-settings__option'}>
+                    <div key={column.id} id={optionId} className={'column-settings__option'}>
                       {tooltipText && !column.getCanHide() && (
-                        <Tooltip position={Positions.TOP_CENTER} text={tooltipText} id={column.columnDef.id} />
+                        <Tooltip position={Positions.TOP_CENTER} text={tooltipText} id={optionId} />
                       )}
                       <Checkbox
                         className={'column-settings__control'}
