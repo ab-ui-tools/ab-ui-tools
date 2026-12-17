@@ -3,6 +3,13 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.16.9](https://github.com/ab-devtools/uilibrary/compare/@ab.uitools/storybook@1.16.8...@ab.uitools/storybook@1.16.9) (2026-12-17)
+
+### Bug Fixes
+
+- rewrite tooltip positioning for zoom, edges, modals and keyboard ([24f74f2](https://github.com/ab-devtools/uilibrary/commit/24f74f2c9e548fe7368ab6cadeabb39400aad5ae))
+- rewrite tooltip positioning for zoom, edges, modals and keyboard ([6f2041b](https://github.com/ab-devtools/uilibrary/commit/6f2041b4642b80b85fe9d54beb5684ac80822b80))
+
 ## [1.16.8](https://github.com/ab-devtools/uilibrary/compare/@ab.uitools/storybook@1.16.7...@ab.uitools/storybook@1.16.8) (2026-12-14)
 
 **Note:** Version bump only for package @ab.uitools/storybook
