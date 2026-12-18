@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.42.3](https://github.com/ab-ui-tools/ab-ui-tools/compare/@ab.uitools/ui-library@1.42.2...@ab.uitools/ui-library@1.42.3) (2026-12-18)
+
+### Bug Fixes
+
+- keep select open when android keyboard appears ([01158a5](https://github.com/ab-ui-tools/ab-ui-tools/commit/01158a5bc24732a6a73d02f1b740337a1522ca25))
+
 ## [1.42.2](https://github.com/ab-ui-tools/ab-ui-tools/compare/@ab.uitools/ui-library@1.42.1...@ab.uitools/ui-library@1.42.2) (2026-12-17)
 
 ### Bug Fixes
