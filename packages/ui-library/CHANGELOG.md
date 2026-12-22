@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [1.43.0](https://github.com/ab-ui-tools/ab-ui-tools/compare/@ab.uitools/ui-library@1.42.3...@ab.uitools/ui-library@1.43.0) (2026-12-22)
+
+### Features
+
+- **svg-icons:** add IconKeyMultiple and IconAirplane ([4c2249b](https://github.com/ab-ui-tools/ab-ui-tools/commit/4c2249b0a9553091f336ca94bb06ac76c533d1c4))
+
 ## [1.42.3](https://github.com/ab-ui-tools/ab-ui-tools/compare/@ab.uitools/ui-library@1.42.2...@ab.uitools/ui-library@1.42.3) (2026-12-18)
 
 ### Bug Fixes

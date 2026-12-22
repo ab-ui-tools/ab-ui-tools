@@ -3,6 +3,10 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.16.11](https://github.com/ab-devtools/uilibrary/compare/@ab.uitools/storybook@1.16.10...@ab.uitools/storybook@1.16.11) (2026-12-22)
+
+**Note:** Version bump only for package @ab.uitools/storybook
+
 ## [1.16.10](https://github.com/ab-devtools/uilibrary/compare/@ab.uitools/storybook@1.16.9...@ab.uitools/storybook@1.16.10) (2026-12-18)
 
 **Note:** Version bump only for package @ab.uitools/storybook
