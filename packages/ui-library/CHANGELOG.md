@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.43.2](https://github.com/ab-ui-tools/ab-ui-tools/compare/@ab.uitools/ui-library@1.43.1...@ab.uitools/ui-library@1.43.2) (2026-12-23)
+
+### Bug Fixes
+
+- bulk select checkbox issue ([948de0a](https://github.com/ab-ui-tools/ab-ui-tools/commit/948de0adbb41ba0dece923e3a95449a28d9e96e0))
+
 ## [1.43.1](https://github.com/ab-ui-tools/ab-ui-tools/compare/@ab.uitools/ui-library@1.43.0...@ab.uitools/ui-library@1.43.1) (2026-12-23)
 
 ### Bug Fixes
