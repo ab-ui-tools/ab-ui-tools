@@ -14,7 +14,15 @@ import { useReactTable, getCoreRowModel, getSortedRowModel, getPaginationRowMode
 import { arrayMove } from '@dnd-kit/sortable';
 import { MouseSensor, TouchSensor, useSensor, useSensors } from '@dnd-kit/core';
 
-import type { Column, ColumnSettings, ICellProps, IHeaderProps, SortingUpdateEvent, TTableProps } from '../types';
+import type {
+  Column,
+  ColumnSettings,
+  TableData,
+  ICellProps,
+  IHeaderProps,
+  SortingUpdateEvent,
+  TTableProps,
+} from '../types';
 
 import { useTableColumnSettings } from './useTableColumnSettings';
 import { loadTableSettings } from '../loadTableSettings';
@@ -87,6 +95,7 @@ export function useTableControl<TData>({
         header: ({ table }: IHeaderProps<TData>) => (
           <IndeterminateCheckbox
             checked={table.getIsAllRowsSelected()}
+            disabled={!table.getCoreRowModel().flatRows.some(row => row.getCanSelect())}
             indeterminate={table.getIsSomeRowsSelected()}
             onChange={table.getToggleAllRowsSelectedHandler()}
           />
@@ -201,7 +210,7 @@ export function useTableControl<TData>({
     columnResizeMode: 'onChange',
     manualSorting: !!onSortChange,
     manualPagination: !!onPaginationChange,
-    enableRowSelection: true,
+    enableRowSelection: row => (row.original as TableData)?.enableRowSelection !== false,
     enableColumnResizing: true,
   });
 
