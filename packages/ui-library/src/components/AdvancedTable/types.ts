@@ -17,7 +17,7 @@ export type TPaginationState = PaginationState;
 export type TPersistColumnSettings = 'localStorage' | 'external';
 
 export type TTableProps<TData> = {
-  data: (TData & { subRows?: TData[] })[];
+  data: (TData & { subRows?: TData[]; enableRowSelection?: boolean })[];
   isLoading?: boolean;
   columns: ColumnDef<TData>[];
   wi?: boolean;
@@ -79,6 +79,7 @@ export interface IHeaderProps<TData> {
 
 export interface TableData {
   subRows: TableData[];
+  enableRowSelection?: boolean;
   [key: string]: unknown;
 }
 
