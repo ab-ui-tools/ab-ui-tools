@@ -96,7 +96,7 @@ export function useTableControl<TData>({
           <IndeterminateCheckbox
             checked={table.getIsAllRowsSelected()}
             disabled={!table.getCoreRowModel().flatRows.some(row => row.getCanSelect())}
-            indeterminate={table.getIsSomeRowsSelected()}
+            indeterminate={table.getIsSomeRowsSelected() && !table.getIsAllRowsSelected()}
             onChange={table.getToggleAllRowsSelectedHandler()}
           />
         ),

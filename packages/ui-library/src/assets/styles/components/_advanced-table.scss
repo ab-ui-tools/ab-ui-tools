@@ -406,6 +406,23 @@
   @include mixin.align-items(center);
   height: 100%;
 
+  .controller.active-checkbox:not(.controller--disabled) {
+    .controller__icon {
+      background-color: var(--ds-controller-selected-bg-default);
+      border-color: var(--ds-controller-selected-bg-default);
+      color: var(--ds-controller-mark-light);
+
+      &:hover {
+        background-color: var(--ds-controller-selected-bg-hover);
+        border-color: var(--ds-controller-selected-bg-hover);
+      }
+
+      .controller__mark {
+        opacity: 1;
+      }
+    }
+  }
+
   &__right {
     @include mixin.absolute(0, 0, 0, unset);
     @include mixin.align-items(center);
