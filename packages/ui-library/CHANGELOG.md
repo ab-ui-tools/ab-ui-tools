@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.43.1](https://github.com/ab-ui-tools/ab-ui-tools/compare/@ab.uitools/ui-library@1.43.0...@ab.uitools/ui-library@1.43.1) (2026-12-23)
+
+### Bug Fixes
+
+- advancet table row selection disabling ([4e58d50](https://github.com/ab-ui-tools/ab-ui-tools/commit/4e58d50faca76c2f55b10e682f050631f019c437))
+
 # [1.43.0](https://github.com/ab-ui-tools/ab-ui-tools/compare/@ab.uitools/ui-library@1.42.3...@ab.uitools/ui-library@1.43.0) (2026-12-22)
 
 ### Features
